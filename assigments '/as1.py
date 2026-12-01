@@ -1,1 +1,1 @@
-#https://githubcom/name/prg-basics.git
+#https://githubcom/name/practise_repo-.git

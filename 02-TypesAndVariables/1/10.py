@@ -5,4 +5,4 @@ def f(sentence):
 if __name__ == "__main__":
     print(f("hello world"))
     print(f("university"))
-    print(f("student"))
+    print(f("student"))s
