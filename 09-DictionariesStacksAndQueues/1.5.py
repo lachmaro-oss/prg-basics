@@ -4,4 +4,9 @@ dictionary = {
     
 
 }
-print(dictionary['COUNTRY'] , dictionary['Population'])
+
+
+
+
+
+    print(dictionary['COUNTRY'] , dictionary['Population'])
